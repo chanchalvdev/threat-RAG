@@ -233,6 +233,22 @@ threatrag/web/        React frontend, Vitest tests, e2e/ (Playwright)
 threatrag/infra/      docker-compose and nginx
 ```
 
+## How I built this
+
+I built ThreatRAG with AI coding agents (the `CLAUDE.md` and `.claude/` files in
+this repo are their instructions), and I held their output to the same bar as
+any contributor's code. The [quality gates](#quality-gates) above are what keep it honest:
+290 unit tests with an 80% coverage floor, integration tests on real Qdrant,
+Redis and Postgres, browser tests, a prompt-injection guard suite scored
+against a held-out set, and retrieval evals that must not regress before a
+prompt, model or retrieval change merges. The [Results](#results) section
+reports the measured numbers.
+
+## Contributing
+
+Issues and pull requests are welcome. See [CONTRIBUTING.md](CONTRIBUTING.md), and report
+vulnerabilities privately as described in [SECURITY.md](SECURITY.md).
+
 ## Licence
 
 MIT — see [LICENSE](LICENSE).
